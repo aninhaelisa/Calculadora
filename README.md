@@ -1,2 +1,2 @@
 # Calculadora
-projeto básico para praticar JS ➕️➗️➖️ +-=
+projeto básico para praticar  +-=
